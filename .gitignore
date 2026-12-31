@@ -1,0 +1,30 @@
+# 虛擬環境
+.venv/
+venv/
+
+# Python 快取與打包產物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 執行時產物（含個人詞庫資料，切勿提交）
+snapshots/
+**/snapshots/
+baseline.json
+**/baseline.json
+whitelist.json
+undo_journal.jsonl
+backup/
+temp/
+*.sqlite3
+*.sqlite3.tmp
+*.log
+
+# 暫存與編輯器
+temp/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
