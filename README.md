@@ -2,6 +2,10 @@
 
 新酷音（Windows PIME / libchewing）本機詞庫治理工作台。單一版本，治理 `%APPDATA%\PIME\chewing\chewing.sqlite3` 的 `userphrase_v1` 表，提供規則圈選、批次刪除、黑名單、保護清單、寫入前自動快照、完整 Undo/Redo，以及（選用）本機 Ollama 語意複核。
 
+## 介面預覽
+
+![主介面：7 欄詞庫表格、右側 ①→④ 治理流程與底部狀態列](assets/readme/screenshot_01.jpg)
+
 ## 安裝與啟動
 
 - 需求：Python 3.12+；可選 Ollama 依賴：`pip install -e ".[ollama]"`
