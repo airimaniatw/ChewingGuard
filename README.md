@@ -33,3 +33,7 @@
 
 - 測試：`tests\smoke_core.py`（12 項）與 `tests\smoke.py`（10 項），皆於暫存假詞庫執行。
 - 限制：PIME 無公開重載 API，僅嘗試結束 `PIMETextService.exe`；唯讀鎖依賴 Windows 檔案屬性；換用不同編碼詞庫出現 `[RAW]` 需重跑 `scripts\build_phone_table.py`。
+
+## 版本紀錄
+
+- 詳見 [CHANGELOG.md](CHANGELOG.md)。
